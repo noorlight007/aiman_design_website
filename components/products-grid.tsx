@@ -129,6 +129,14 @@ export function ProductsGrid({ products, breadcrumbName = "men", isLoading = fal
     )
   }
 
+  if (products.length === 0) {
+    return (
+      <div className="flex w-full items-center justify-center py-20">
+        <div className="text-center text-gray-500 text-6xl font-bold">Nothing to show</div>
+      </div>
+    )
+  }
+
   return (
     <>
       {/* Products Grid */}
